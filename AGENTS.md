@@ -1,6 +1,8 @@
 # MMViewer 開発ガイド
 
-Windows 11向けの閲覧専用Markdown・Mermaidアプリ。C++20 / Win32 / GDI+を使い、配布物は `dist/MMViewer.exe`。Markdownはmd4c、Mermaidは同梱の公式エンジンとWebView2 Runtimeで描画する。
+Windows 11とmacOS向けの閲覧専用Markdown・Mermaidアプリ。Windows版はC++20 / Win32 / GDI+を使い、配布物は `dist/MMViewer.exe`。Markdownはmd4c、Mermaidは同梱の公式エンジンとWebView2 Runtimeで描画する。
+
+Mac版はObjective-C++ / AppKit / WebKitを使い、配布物は`dist/MMViewer.app`。入口は`src/macos/`、ビルドと検証は`./scripts/build-macos.sh --test`。操作とWindows版との差は[docs/macOS.md](docs/macOS.md)を参照する。
 
 ## 作業の進め方
 

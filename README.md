@@ -1,6 +1,14 @@
 # MMViewer
 
-Windows 11（64ビット）用のMarkdown・Mermaidビューアーです。
+Windows 11とmacOS用のMarkdown・Mermaidビューアーです。
+
+## Mac版
+
+`dist/MMViewer.app`をダブルクリックして起動します。Command+Oでファイルを、Command+Shift+Oでフォルダを開けます。MermaidはmacOS標準のWebKitと同梱の公式エンジンで描画します。
+
+ビルドは`./scripts/build-macos.sh --test`で実行できます。Apple SiliconとIntelの両方に対応するUniversalアプリを作成します。操作、対応範囲、ビルド環境は[Mac版の説明](docs/macOS.md)を参照してください。
+
+以下はWindows版の操作と仕様です。
 
 ## 起動
 

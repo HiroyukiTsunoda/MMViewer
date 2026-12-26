@@ -1,0 +1,32 @@
+:root { color-scheme: light; --bg:#fff; --text:#24292f; --muted:#667085; --line:#dce2e8; --panel:#f5f7fa; --accent:#0969da; }
+:root.dark { color-scheme:dark; --bg:#1c2027; --text:#e4e8ef; --muted:#9da8b8; --line:#38414e; --panel:#242b35; --accent:#79b8ff; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif; overflow-wrap:break-word; }
+main { max-width:940px; margin:0 auto; padding:36px 44px 90px; }
+.wide main { max-width:none; }
+h1,h2,h3,h4,h5,h6 { line-height:1.4; font-weight:650; margin:1.7em 0 .7em; scroll-margin-top:24px; }
+h1 { font-size:2em; padding-bottom:.4em; border-bottom:1px solid var(--line); margin-top:0; }
+h2 { font-size:1.5em; border-bottom:1px solid var(--line); padding-bottom:.35em; }
+h3 { font-size:1.2em; }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+p,ul,ol,pre,blockquote,table { margin:0 0 1.15em; }
+code { font: .88em/1.65 ui-monospace,SFMono-Regular,Menlo,monospace; background:var(--panel); border-radius:4px; padding:.18em .35em; }
+pre { padding:18px 20px; border:1px solid var(--line); border-radius:8px; background:var(--panel); overflow:auto; }
+pre code { padding:0; background:transparent; white-space:pre; }
+pre.source { border:0; padding:0; background:transparent; overflow:visible; }
+.source code { white-space:pre-wrap; overflow-wrap:anywhere; }
+blockquote { border-left:4px solid var(--line); padding:0 18px; color:var(--muted); }
+table { border-collapse:collapse; display:block; overflow:auto; width:max-content; max-width:100%; }
+th,td { border:1px solid var(--line); padding:8px 14px; } th { background:var(--panel); text-align:left; }
+tr:nth-child(even) { background:var(--panel); }
+img { max-width:100%; height:auto; } hr { border:0; border-top:1px solid var(--line); margin:2em 0; }
+input[type=checkbox] { accent-color:var(--accent); }
+.diagram { border:1px solid var(--line); border-radius:8px; padding:20px; margin:0 0 1.15em; overflow:auto; background:var(--panel); }
+.diagram svg { display:block; max-width:none !important; pointer-events:none; }
+.diagram .error { color:#d65b58; white-space:pre-wrap; }
+.diagram details { color:var(--muted); margin-top:12px; font-size:13px; }
+.diagram details pre { margin-top:10px; }
+.diagram-label { color:var(--muted); font-size:13px; }
+#mermaid-worker { position:fixed; left:-12000px; top:0; width:1600px; height:1200px; border:0; }
+.empty { text-align:center; padding-top:90px; color:var(--muted); } .empty h1 { color:var(--text); border:0; }
+@media(max-width:600px) { main { padding:24px 20px 60px; } }
